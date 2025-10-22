@@ -1,0 +1,5 @@
+{
+  "name": "Library Management System",
+  "description": "A frontend application for a Library Management System, allowing users to manage books, track borrowed items, and handle user authentication. It features a dashboard, book listing, and forms for adding and editing books.",
+  "requestFramePermissions": []
+}
